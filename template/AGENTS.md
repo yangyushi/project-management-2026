@@ -4,7 +4,7 @@ This is a reusable workspace template for managing projects in an AI-native way.
 
 ## Required Structure
 
-Keep the workspace scaffold exact. Do not create new top-level entries. The only approved top-level entries are:
+Keep the Core Template scaffold exact. The only Core Template top-level entries are:
 
 ```text
 .
@@ -31,6 +31,8 @@ Keep the workspace scaffold exact. Do not create new top-level entries. The only
 |-- report
 |-- AGENTS.md
 ```
+
+After this template is copied into a Working Workspace, tool-specific adapter files and directories are permitted top-level exceptions when the selected agent application requires them. Examples include `CLAUDE.md`, `GEMINI.md`, `.claude/`, and other application configuration. Add only the adapters that are needed. Keep `AGENTS.md` and `.agents/skills/` canonical, and prefer adapters that import or reference them instead of duplicating their contents.
 
 The scaffold is exact, but these controlled-growth locations may receive normal contents:
 

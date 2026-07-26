@@ -19,22 +19,31 @@
 4. 用 agentic 应用打开复制后的文件夹。
 5. 开始工作前，让 agent 先读取 `AGENTS.md`。
 
-PowerShell 示例：
-
-```powershell
-Copy-Item -Recurse -LiteralPath .\template-cn -Destination C:\Work\我的工作区
-```
-
 不要直接在这个分发仓库的模板目录中开展日常工作。公开模板的维护和复制后工作区的使用应彼此分开。
+
+## 应用兼容性
+
+| Agent 应用 | 读取 `AGENTS.md` | 发现 `.agents/skills/` | 兼容情况 |
+|---|---:|---:|---|
+| Codex | 是 | 是 | 直接可用 |
+| OpenCode | 是 | 是 | 直接可用 |
+| Cursor | 是 | 是 | 直接可用 |
+| Windsurf / Cascade | 是 | 是 | 直接可用 |
+| GitHub Copilot | 是 | 是 | 本地直接可用；云端使用需要 GitHub 仓库 |
+| Gemini CLI | 需要适配文件或配置 | 是 | 少量适配 |
+| Claude Code | 需要适配文件 | 需要适配目录 | 需要适配 |
+| Aider | 需要手动加载 | 不会自动发现 | 手动适配 |
+
+请打开复制后的工作区根目录，而不是只打开某个项目目录，这样 agent 才能发现工作区说明和技能。具体设置方法和官方文档链接见[适配不同 Agent 应用](ADAPTING_TO_AGENT_APPLICATIONS.md)。
 
 ## 工作区模型
 
-- 需要长期保留的项目工作放在 `projects/` 或 `项目工作区/` 下。
+- 需要长期保留的项目工作放在 `projects/` 或 `工作区/` 下。
 - 只有会产生或修改长期文件的任务才需要新建项目目录。
 - 每个项目都可以独立初始化 Git；Git 不是强制要求。
 - 多个 agent 可以在不同项目目录中并行工作，不共享分支或暂存区状态。
 - 项目专属交付物留在对应项目中。
-- `report/` 或 `正式成果/` 只用于跨项目或工作区层面的汇总。
+- `report/` 或 `成果/` 只用于跨项目或工作区层面的汇总。
 - agent 在开始实质性工作时先读取记忆索引，再只读取相关条目。
 - agent 必须先提出记忆更新建议，得到用户批准后才能写入。
 
@@ -48,20 +57,8 @@ Copy-Item -Recurse -LiteralPath .\template-cn -Destination C:\Work\我的工作�
 
 核心模板只包含 `check-text-encoding`。它使用 Python 标准库检查文本是否符合严格 UTF-8 可移植性要求。本地还保存了一份已标明来源和许可的 Agent Skills 规范快照，供离线参考。
 
-## 仓库维护
-
-英文模板是权威版本。修改 `template/` 后，必须对 `template-cn/` 做语义一致的中文更新。
-
-本地运行验证：
-
-```powershell
-python .\scripts\validate_templates.py
-```
-
-GitHub Actions 会运行相同的检查。
-
 ## 许可
 
 原创内容采用 [MIT License](../LICENSE)。本地保存的 Agent Skills 规范继续遵循上游许可，详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 
-贡献方式见 [CONTRIBUTING.md](CONTRIBUTING.md)，安全问题报告方式见 [SECURITY.md](SECURITY.md)。
+另请参阅[应用适配说明](ADAPTING_TO_AGENT_APPLICATIONS.md)、[仓库维护说明](REPOSITORY_MAINTENANCE.md)、[贡献指南](CONTRIBUTING.md)和[安全政策](SECURITY.md)。

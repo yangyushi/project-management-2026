@@ -23,10 +23,10 @@ description: 检查文本文件编码是否适合跨系统使用。适用于审�
 
 ## 快速开始
 
-在仓库或目标目录中运行：
+从当前技能目录解析脚本路径。从工作区根目录运行：
 
 ```sh
-python scripts/check_text_encoding.py .
+python .agents/skills/check-text-encoding/scripts/check_text_encoding.py .
 ```
 
 如果 `python` 不可用：
@@ -37,25 +37,25 @@ python scripts/check_text_encoding.py .
 只扫描 Markdown：
 
 ```sh
-python scripts/check_text_encoding.py . --include-ext .md
+python .agents/skills/check-text-encoding/scripts/check_text_encoding.py . --include-ext .md
 ```
 
 发现不可移植文本文件时让自动化失败：
 
 ```sh
-python scripts/check_text_encoding.py . --fail-on-warn
+python .agents/skills/check-text-encoding/scripts/check_text_encoding.py . --fail-on-warn
 ```
 
 只执行确定安全的自动修复：
 
 ```sh
-python scripts/check_text_encoding.py . --fix-safe
+python .agents/skills/check-text-encoding/scripts/check_text_encoding.py . --fix-safe
 ```
 
 ## 工作流程
 
 1. 确认目标目录或文件。
-2. 对目标运行 `scripts/check_text_encoding.py`。
+2. 相对于当前技能目录解析 `scripts/check_text_encoding.py`，然后对目标运行该脚本。
 3. 默认认为以下结果可移植：
    - `UTF-8`
    - `empty` 文件

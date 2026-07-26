@@ -25,10 +25,10 @@ Agents that cannot run Python can still follow the policy and workflow manually.
 
 ## Quick Start
 
-From the repository or target folder:
+Resolve the script from this skill directory. From the workspace root:
 
 ```sh
-python scripts/check_text_encoding.py .
+python .agents/skills/check-text-encoding/scripts/check_text_encoding.py .
 ```
 
 If `python` is not available:
@@ -39,25 +39,25 @@ If `python` is not available:
 To scan only Markdown:
 
 ```sh
-python scripts/check_text_encoding.py . --include-ext .md
+python .agents/skills/check-text-encoding/scripts/check_text_encoding.py . --include-ext .md
 ```
 
 To fail automation when non-portable text files are found:
 
 ```sh
-python scripts/check_text_encoding.py . --fail-on-warn
+python .agents/skills/check-text-encoding/scripts/check_text_encoding.py . --fail-on-warn
 ```
 
 To apply only deterministic fixes:
 
 ```sh
-python scripts/check_text_encoding.py . --fix-safe
+python .agents/skills/check-text-encoding/scripts/check_text_encoding.py . --fix-safe
 ```
 
 ## Workflow
 
 1. Identify the target directory or files.
-2. Run `scripts/check_text_encoding.py` on the target.
+2. Resolve `scripts/check_text_encoding.py` relative to this skill directory and run it on the target.
 3. Treat these as portable by default:
    - `UTF-8`
    - `empty` files
