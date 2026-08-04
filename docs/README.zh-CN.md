@@ -23,18 +23,20 @@
 
 ## 应用兼容性
 
-| Agent 应用 | 读取 `AGENTS.md` | 发现 `.agents/skills/` | 兼容情况 |
-|---|---:|---:|---|
-| Codex | 是 | 是 | 直接可用 |
-| OpenCode | 是 | 是 | 直接可用 |
-| Cursor | 是 | 是 | 直接可用 |
-| Windsurf / Cascade | 是 | 是 | 直接可用 |
-| GitHub Copilot | 是 | 是 | 本地直接可用；云端使用需要 GitHub 仓库 |
-| Gemini CLI | 需要适配文件或配置 | 是 | 少量适配 |
-| Claude Code | 需要适配文件 | 需要适配目录 | 需要适配 |
-| Aider | 需要手动加载 | 不会自动发现 | 手动适配 |
+兼容性快照日期：**2026-08-04**。应用提供正式版本或标签时，表格会链接到相应记录。“文档快照”表示该产品持续交付，没有一个能够代表所有相关使用方式的统一版本号。
 
-请打开复制后的工作区根目录，而不是只打开某个项目目录，这样 agent 才能发现工作区说明和技能。具体设置方法和官方文档链接见[适配不同 Agent 应用](ADAPTING_TO_AGENT_APPLICATIONS.md)。
+| Agent 应用 | 参考版本、标签或快照 | 读取 `AGENTS.md` | 发现 `.agents/skills/` | 兼容情况 |
+|---|---|---:|---:|---|
+| Codex | [CLI `0.146.0`（`rust-v0.146.0`）](https://github.com/openai/codex/releases/tag/rust-v0.146.0) | 是 | 是 | 直接可用 |
+| OpenCode | [`v1.18.12`](https://github.com/anomalyco/opencode/releases/tag/v1.18.12) | 是 | 是 | 直接可用 |
+| Cursor | [桌面版 `3.11`](https://cursor.com/en-US/changelog) | 是 | 是 | 直接可用 |
+| Windsurf / Cascade | [文档快照，2026-08-04](https://docs.devin.ai/desktop/cascade/agents-md) | 是 | 是 | 直接可用 |
+| GitHub Copilot | GitHub Docs 提交 [`78efbb3`](https://github.com/github/docs/blob/78efbb3bf311747a63ee50cec7f0feaef84d609b/content/copilot/reference/custom-instructions-support.md) 和 [`9f5e5c8`](https://github.com/github/docs/blob/9f5e5c809fcc60731697e1ddebd3b1bc952284d9/content/copilot/concepts/agents/about-agent-skills.md) | 是 | 是 | 本地直接可用；云端使用需要 GitHub 仓库 |
+| Gemini CLI | [`v0.53.1`](https://github.com/google-gemini/gemini-cli/releases/tag/v0.53.1) | 需要适配文件或配置 | 是 | 少量适配 |
+| Claude Code | [`v2.1.221`](https://github.com/anthropics/claude-code/releases/tag/v2.1.221) | 需要适配文件 | 需要适配目录 | 需要适配 |
+| Aider | [标签 `v0.86.2`（提交 `253f036`）](https://github.com/Aider-AI/aider/tree/253f0368b873ba30d8ee26e463718f0c03614ddf) | 需要手动加载 | 不会自动发现 | 手动适配 |
+
+请打开复制后的工作区根目录，而不是只打开某个项目目录，这样 agent 才能发现工作区说明和技能。具体设置方法和官方文档链接见[适配不同 Agent 应用](ADAPTING_TO_AGENT_APPLICATIONS.md)，已被取代的旧表格保存在[兼容性历史](COMPATIBILITY_HISTORY.md)中。
 
 ## 工作区模型
 

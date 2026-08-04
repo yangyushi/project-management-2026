@@ -7,7 +7,7 @@ The templates use two cross-agent conventions as their canonical sources:
 
 Some applications recognize both conventions directly. Others require a small adapter in the copied workspace. These adapters do not change the workspace workflow; they only help an application discover the canonical instructions and skills.
 
-Compatibility was checked against the linked official documentation in July 2026.
+Compatibility was checked against the releases, tags, and official-documentation snapshots recorded in the root README on 2026-08-04. Superseded assessments are preserved in [Compatibility History](COMPATIBILITY_HISTORY.md).
 
 ## English
 

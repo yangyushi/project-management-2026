@@ -85,6 +85,7 @@ ROOT_REQUIRED_FILES = {
     "LICENSE",
     "README.md",
     "docs/ADAPTING_TO_AGENT_APPLICATIONS.md",
+    "docs/COMPATIBILITY_HISTORY.md",
     "docs/CONTEXT.md",
     "docs/CONTRIBUTING.md",
     "docs/README.zh-CN.md",
