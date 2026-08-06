@@ -23,20 +23,20 @@ Do not put ongoing work directly inside this distribution repository. Updating t
 
 ## Application Compatibility
 
-Compatibility snapshot: **2026-08-04**. A release or tag is linked when the application publishes one. “Docs snapshot” means the product is continuously delivered and has no single version that represents all covered surfaces.
+Compatibility snapshot: **2026-08-04**.
 
-| Agent application | Reference release, tag, or snapshot | Reads `AGENTS.md` | Discovers `.agents/skills/` | Compatibility |
+| Agent application | Version | Reads `AGENTS.md` | Reads `.agents/skills/` | Compatibility |
 |---|---|---:|---:|---|
-| Codex | [CLI `0.146.0` (`rust-v0.146.0`)](https://github.com/openai/codex/releases/tag/rust-v0.146.0) | Yes | Yes | Works directly |
+| Codex (CLI) | [`v0.146.0`](https://github.com/openai/codex/releases/tag/rust-v0.146.0) | Yes | Yes | Works directly |
 | OpenCode | [`v1.18.12`](https://github.com/anomalyco/opencode/releases/tag/v1.18.12) | Yes | Yes | Works directly |
-| Cursor | [Desktop `3.11`](https://cursor.com/en-US/changelog) | Yes | Yes | Works directly |
-| Windsurf / Cascade | [Docs snapshot, 2026-08-04](https://docs.devin.ai/desktop/cascade/agents-md) | Yes | Yes | Works directly |
-| GitHub Copilot | GitHub Docs commits [`78efbb3`](https://github.com/github/docs/blob/78efbb3bf311747a63ee50cec7f0feaef84d609b/content/copilot/reference/custom-instructions-support.md) and [`9f5e5c8`](https://github.com/github/docs/blob/9f5e5c809fcc60731697e1ddebd3b1bc952284d9/content/copilot/concepts/agents/about-agent-skills.md) | Yes | Yes | Works directly locally; cloud use requires a GitHub repository |
-| Gemini CLI | [`v0.53.1`](https://github.com/google-gemini/gemini-cli/releases/tag/v0.53.1) | Adapter or configuration needed | Yes | Minor adaptation |
-| Claude Code | [`v2.1.221`](https://github.com/anthropics/claude-code/releases/tag/v2.1.221) | Adapter needed | Adapter needed | Adaptation required |
-| Aider | [tag `v0.86.2` (commit `253f036`)](https://github.com/Aider-AI/aider/tree/253f0368b873ba30d8ee26e463718f0c03614ddf) | Manual loading needed | No automatic discovery | Manual adaptation |
+| Cursor | [`3.11`](https://cursor.com/en-US/changelog) | Yes | Yes | Works directly |
+| Windsurf | [2026-08-04](https://docs.devin.ai/desktop/cascade/agents-md) | Yes | Yes | Works directly |
+| GitHub Copilot | [`78efbb3`](https://github.com/github/docs/blob/78efbb3bf311747a63ee50cec7f0feaef84d609b/content/copilot/reference/custom-instructions-support.md)  | Yes | Yes | Works directly locally |
+| Gemini CLI | [`v0.53.1`](https://github.com/google-gemini/gemini-cli/releases/tag/v0.53.1) | No | Yes | Adaptation required |
+| Claude Code | [`v2.1.221`](https://github.com/anthropics/claude-code/releases/tag/v2.1.221) | No | No | Adaptation required |
 
-Open the copied workspace root—not only an individual project folder—so agents can discover its instructions and skills. See [Adapting to Agent Applications](docs/ADAPTING_TO_AGENT_APPLICATIONS.md) for exact setup instructions and official documentation links. Superseded tables are preserved in [Compatibility History](docs/COMPATIBILITY_HISTORY.md).
+- See [Adapting to Agent Applications](docs/ADAPTING_TO_AGENT_APPLICATIONS.md) for exact setup instructions and official documentation links. 
+- Historical compatibility tables are preserved in [Compatibility History](docs/COMPATIBILITY_HISTORY.md).
 
 ## Workspace Model
 
